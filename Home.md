@@ -1,0 +1,25 @@
+# CHAT UDPecho
+Sistema di comunicazione in tempo reale che permette a più utenti di scambiarsi brevi messaggi scritti, emulando una conversazione o chiacchierata.
+## Componenti principali
+Server - sta sempre in ascolto, appena riceve un messaggio lo inoltra a tutti gli utenti presenti nella chat e ha un **Buffer** per contenere gli ultimi 10 messagi. <br>
+Client - un utente generico, che può inviare un messaggio a tutti gli utenti presenti nella chat e ricevere gli messaggi da tutti gli utenti presenti nella stessa chat. <br>
+Socket - Un socket è un oggetto software che permette l'invio e la ricezione di dati, tra host remoti (tramite una rete) o tra processi locali (Inter-Process Communication). I componenti principali per una socket sono: IPaddress -32bit, Porta - 16 bit.<br>
+## Linguaggio di implementazione
+JAVA - linguaggio di programmazione ad alto livello. <br>
+## Classi utilizzate
+DatagramSocket - permette di realizzare un socket in linguaggio JAVA per inviare e ricevere dei pacchetti <br>
+InetAddress - permette di rappresentare un indirizzo di _Internet Protocol(IP)_<br>
+Clients - una _inner class_ per comodità, rende la gestione della porta e dell'indirizzo IP più facile. <br>
+HashMap<k, v> - permette di salvare un oggetto in base a un valore specifico(KEY-chiave), in questo caso HashMap<String, Clients>. <br>
+LinkedList<TIPO> - la lista doppiamente concatenata che memorizza la posizione in cui è stato inserito un oggetto, pertanto può essere considerate la struttura di dati ordinata.<br>
+Thread - permette di realizzare la concorrenza dei più flussi di esecuzione contemporariamente(_multithreading_). <br>
+## Commandi utilizzati
+_vedi il codice_
+## Compiti
+### Associare il nickname ad ogni client
+Prima di inviare il pacchetto l'utente deve inserire un _NICKNAME_ nel apposito campo (FIELD) di interfaccia grafica. Succesivamente puo' inserire il messagio sempre nel apposito campo, altrimenti il nickname di _default_ è **UTENTE**, e concatenato all'intero messaggio.
+### Creare l'interfaccia grafica
+_ClientFrame.java_ rappresenta l'interfaccia grafica con i campi per inserire il nickname, messagio da inviare, pulsante _INVIA_ e CAMPO di testo dove vengono mostrati i messaggi ricevuti dagli altri utenti.
+### Memorizzazione degli ultimi 10 messaggi da poter inoltrare a nuovi utenti
+LinkedList<String> ltm (LastTenMessages)= new LinkedList<>(); - UDPEcho.java-> riga 57, permette di contenere fino a 10 messaggi inviati da tutti gli utenti e inviati a un utente appena arrivato. <br>
+
