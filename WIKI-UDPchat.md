@@ -15,6 +15,11 @@ LinkedList<TIPO> - la lista doppiamente concatenata che memorizza la posizione i
 Thread - permette di realizzare la concorrenza dei più flussi di esecuzione contemporariamente(_multithreading_). <br>
 ## Commandi utilizzati
 _vedi il codice_
+* DatagramSocket socket= new DatagramSocket()- serve per creare la socket, sia il SERVER sia il CLIENT devono istanziare il socket, un'unica differenza sostanziale è che server ha bisogno di una _porta_ specificata nel costruttore (... new DatagramSocket(int PORT)). 
+* DatagramPacket(Byte[] buffer, int length, InetAddress address, int Port)- un pacchetto da inviare e/o da ricevere è composto da vari campi: buffer - un'area di memoria dedicata nella RAM per contenere i dati ricevuti e/o da mandare, length - lunghezza del buffer, address - l'indirizzo IP del server, porta alla quale si dovono inoltrare i pacchetti.
+* socket.send(DP)- viene inviato un pacchetto al server.
+* socket.receive(DP)- il client sta in ascolto per ricevere un pacchetto.
+
 ## Compiti
 ### Associare il nickname ad ogni client
 Prima di inviare il pacchetto l'utente deve inserire un _NICKNAME_ nel apposito campo (FIELD) di interfaccia grafica. Succesivamente puo' inserire il messagio sempre nel apposito campo, altrimenti il nickname di _default_ è **UTENTE**, e concatenato all'intero messaggio.
