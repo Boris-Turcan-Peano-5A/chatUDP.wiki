@@ -14,7 +14,7 @@ HashMap<k, v> - permette di salvare un oggetto in base a un valore specifico(KEY
 LinkedList<TIPO> - la lista doppiamente concatenata che memorizza la posizione in cui è stato inserito un oggetto, pertanto può essere considerate la struttura di dati ordinata.<br>
 Thread - permette di realizzare la concorrenza dei più flussi di esecuzione contemporariamente(_multithreading_). <br>
 ## Commandi utilizzati
-_vedi il codice_
+_il codice_
 * DatagramSocket socket= new DatagramSocket()- serve per creare la socket, sia il SERVER sia il CLIENT devono istanziare il socket, un'unica differenza sostanziale è che server ha bisogno di una _porta_ specificata nel costruttore (... new DatagramSocket(int PORT)). 
 * DatagramPacket(Byte[] buffer, int length, InetAddress address, int Port)- un pacchetto da inviare e/o da ricevere è composto da vari campi: buffer - un'area di memoria dedicata nella RAM per contenere i dati ricevuti e/o da mandare, length - lunghezza del buffer, address - l'indirizzo IP del server, porta alla quale si dovono inoltrare i pacchetti.
 * socket.send(DP)- viene inviato un pacchetto al server.
