@@ -29,6 +29,7 @@ Prima di inviare il pacchetto l'utente deve inserire un _NICKNAME_ nel apposito 
 _ClientFrame.java_ rappresenta l'interfaccia grafica con i campi per inserire il nickname, messagio da inviare, pulsante _INVIA_ e CAMPO di testo dove vengono mostrati i messaggi ricevuti dagli altri utenti.
 ### Memorizzazione degli ultimi 10 messaggi da poter inoltrare a nuovi utenti
 LinkedList<String> ltm (LastTenMessages)= new LinkedList<>(); - UDPEcho.java-> riga 57, permette di contenere fino a 10 messaggi inviati da tutti gli utenti e inviati a un utente appena collegato. <br>
+<br>
 ![ImageGroupChat](https://github.com/Boris-Turcan-Peano-5A/chatUDP/blob/master/chatudpclient/chatImage.png)
 
 
