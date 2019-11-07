@@ -12,7 +12,7 @@ InetAddress - permette di rappresentare un indirizzo di _Internet Protocol(IP)_<
 Clients - una _inner class_ per comodità, rende la gestione della porta e dell'indirizzo IP più facile. <br>
 HashMap<k, v> - permette di salvare un oggetto in base a un valore specifico(KEY-chiave), in questo caso HashMap<String, Clients>. <br>
 LinkedList<TIPO> - la lista doppiamente concatenata che memorizza la posizione in cui è stato inserito un oggetto, pertanto può essere considerate la struttura di dati ordinata.<br>
-Thread - permette di realizzare la concorrenza dei più flussi di esecuzione contemporariamente(_multithreading_). <br>
+Thread - permette di realizzare la concorrenza dei più flussi di esecuzione contemporariamente(_multithreading_), così è possibile contemporariamente ricevere e inviare i messaggi. <br>
 ## Commandi utilizzati
 [_codice client_](https://github.com/Boris-Turcan-Peano-5A/chatUDP/blob/master/chatudpclient/ClientFrame.java)
 <br>
@@ -29,4 +29,6 @@ Prima di inviare il pacchetto l'utente deve inserire un _NICKNAME_ nel apposito 
 _ClientFrame.java_ rappresenta l'interfaccia grafica con i campi per inserire il nickname, messagio da inviare, pulsante _INVIA_ e CAMPO di testo dove vengono mostrati i messaggi ricevuti dagli altri utenti.
 ### Memorizzazione degli ultimi 10 messaggi da poter inoltrare a nuovi utenti
 LinkedList<String> ltm (LastTenMessages)= new LinkedList<>(); - UDPEcho.java-> riga 57, permette di contenere fino a 10 messaggi inviati da tutti gli utenti e inviati a un utente appena collegato. <br>
+![ImageGroupChat](https://github.com/Boris-Turcan-Peano-5A/chatUDP/blob/master/chatudpclient/chatImage.png)
+
 
