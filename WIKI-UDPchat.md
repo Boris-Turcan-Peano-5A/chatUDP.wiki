@@ -12,7 +12,7 @@ JAVA - linguaggio di programmazione ad alto livello. <br>
 DatagramSocket - permette di realizzare un socket in linguaggio JAVA per inviare e ricevere dei pacchetti <br>
 DatagramPacket - permette di implementare un servizio di consegna dei pacchetti (connectionless) <br>
 InetAddress - permette di rappresentare un indirizzo di _Internet Protocol(IP)_<br>
-Clients - una _inner class_ per comodità, rende la gestione della porta e dell'indirizzo IP più facile <br>
+Clients - una _classe_ per comodità, rende la gestione della porta e dell'indirizzo IP più facile <br>
 HashMap<k, v> - permette di salvare un oggetto in base a un valore specifico(KEY-chiave), in questo caso HashMap<String, Clients>. <br>
 LinkedList<TIPO> - la lista doppiamente concatenata che memorizza la posizione in cui è stato inserito un oggetto, pertanto può essere considerate la struttura di dati ordinata.<br>
 Thread - permette di realizzare la concorrenza dei più flussi di esecuzione contemporariamente(_multithreading_), così è possibile contemporariamente ricevere e inviare i messaggi. <br>
@@ -20,7 +20,7 @@ Thread - permette di realizzare la concorrenza dei più flussi di esecuzione con
 [_codice client_](https://github.com/Boris-Turcan-Peano-5A/chatUDP/blob/master/chatudpclient/ClientFrame.java)
 <br>
 [_codice server_](https://github.com/Boris-Turcan-Peano-5A/chatUDP/blob/master/serverudpchat/UDPEcho.java)
-* DatagramSocket socket= new DatagramSocket()- serve per creare la socket, sia il SERVER sia il CLIENT devono istanziare il socket, un'unica differenza sostanziale è che server ha bisogno di una _porta_ specificata nel costruttore (... new DatagramSocket(int PORT)) in modo da poter rimanere "in ascolto" sulla porta stabilita, mentre per il _client_ non c'è tale definizione della porta, perchè il _Sistema Operativo_ si occupa di provvedere (e quindi gestire) una porta al client.<br>
+* DatagramSocket socket= new DatagramSocket()- serve per creare la socket, sia il SERVER sia il CLIENT devono istanziare il socket, un'unica differenza sostanziale è che server ha bisogno di una _porta_ specificata nel costruttore (... new DatagramSocket(int PORT)) in modo da poter rimanere "in ascolto" sulla porta stabilita, mentre per il _client_ non c'è tale definizione della porta, perchè il _Sistema Operativo_ si occupa di provvedere (e quindi gestire) la porta al client.<br>
 * DatagramPacket(Byte[] buffer, int length, InetAddress address, int Port)- un pacchetto da inviare e/o da ricevere è composto da vari campi: buffer - un'area di memoria dedicata nella RAM per contenere i dati da ricevere e/o da mandare, length - lunghezza del buffer, address - l'indirizzo IP del server, porta alla quale si dovono inoltrare i pacchetti.
 * socket.send(DP)- viene inviato un pacchetto al server.
 * socket.receive(DP)- il client sta in ascolto per ricevere un pacchetto, nel DP è specificato il buffer, ovvero lo spazio di memoria nella RAM, dove verra salvato il pacchetto ricevuto(lo spazio dedicato).
